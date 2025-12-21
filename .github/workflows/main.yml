@@ -1,0 +1,51 @@
+name: Daily AgriMacro Report Generation
+
+on:
+  schedule:
+    # Runs every day at 10:00 AM EST (2 PM UTC)
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+
+jobs:
+  build_and_run:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Set up Python 3.11
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+
+    - name: Install dependencies
+      run: |
+        python -m venv venv
+        source venv/bin/activate
+        pip install --upgrade pip
+        pip install -r requirements.txt
+      working-directory: ./agrimacro_engine
+
+    - name: Run AgriMacro Engine
+      run: |
+        source venv/bin/activate
+        python agrimacro_cli.py run
+      working-directory: ./agrimacro_engine
+      env:
+        FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        USDA_QUICKSTATS_KEY: ${{ secrets.USDA_QUICKSTATS_KEY }}
+        USDA_MMN_KEY: ${{ secrets.USDA_MMN_KEY }}
+        CFTC_SOCRATA_APP_TOKEN: ${{ secrets.CFTC_SOCRATA_APP_TOKEN }}
+        NOAA_TOKEN: ${{ secrets.NOAA_TOKEN }}
+        TOMORROW_IO_API_KEY: ${{ secrets.TOMORROW_IO_API_KEY }}
+
+    - name: Commit and Push Report
+      uses: stefanzweifel/git-auto-commit-action@v5
+      with:
+        commit_message: "Automated Report: AgriMacro Daily Premium Report"
+        file_pattern: "agrimacro_engine/output/**/*.md agrimacro_engine/output/**/*.html agrimacro_engine/output/**/*.json"
+        repository: .
+        commit_user_name: AgriMacro Bot
+        commit_user_email: bot@agrimacro.com
+        commit_author: AgriMacro Bot <bot@agrimacro.com>
