@@ -9,10 +9,14 @@ on:
 jobs:
   build_and_run:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     
     steps:
     - name: Checkout repository
       uses: actions/checkout@v4
+      with:
+        token: ${{ github.token }}
 
     - name: Set up Python 3.11
       uses: actions/setup-python@v5
@@ -48,7 +52,7 @@ jobs:
         if [ -n "$(git status --porcelain output/)" ]; then
           git add output/
           git commit -m "Automated Report: AgriMacro Daily Premium Report"
-          git push https://${{ secrets.GITHUB_TOKEN_WORKFLOW }}@github.com/${{ github.repository }}.git main
+          git push origin main
         else
           echo "No changes in output directory"
         fi
