@@ -25,12 +25,15 @@ jobs:
         source venv/bin/activate
         pip install --upgrade pip
         pip install -r requirements.txt
+      working-directory: ./agrimacro_engine
 
     - name: Run AgriMacro Engine
       run: |
         source venv/bin/activate
         python agrimacro_cli.py run
+      working-directory: ./agrimacro_engine
       env:
+        # Secrets for API keys (must be set in GitHub Secrets)
         FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         USDA_QUICKSTATS_KEY: ${{ secrets.USDA_QUICKSTATS_KEY }}
         USDA_MMN_KEY: ${{ secrets.USDA_MMN_KEY }}
@@ -42,7 +45,8 @@ jobs:
       uses: stefanzweifel/git-auto-commit-action@v5
       with:
         commit_message: "Automated Report: AgriMacro Daily Premium Report"
-        file_pattern: "output/**/*.md output/**/*.html output/**/*.json"
+        # The reports are saved in the output directory
+        file_pattern: "agrimacro_engine/output/**/*.md agrimacro_engine/output/**/*.html agrimacro_engine/output/**/*.json"
         repository: .
         commit_user_name: AgriMacro Bot
         commit_user_email: bot@agrimacro.com
