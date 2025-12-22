@@ -1,0 +1,13 @@
+requests
+pandas
+pydantic
+duckdb
+beautifulsoup4
+lxml
+python-dotenv
+pytz
+pytest
+pytest-cov
+mkdocs
+mkdocs-material
+GitPython
