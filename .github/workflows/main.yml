@@ -48,7 +48,7 @@ jobs:
         if [ -n "$(git status --porcelain output/)" ]; then
           git add output/
           git commit -m "Automated Report: AgriMacro Daily Premium Report"
-          git push origin main
+          git push https://${{ secrets.GITHUB_TOKEN_WORKFLOW }}@github.com/${{ github.repository }}.git main
         else
           echo "No changes in output directory"
         fi
