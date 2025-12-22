@@ -39,13 +39,16 @@ jobs:
         NOAA_TOKEN: ${{ secrets.NOAA_TOKEN }}
         TOMORROW_IO_API_KEY: ${{ secrets.TOMORROW_IO_API_KEY }}
 
-    - name: Commit and Push Report
-      uses: stefanzweifel/git-auto-commit-action@v5
-      with:
-        commit_message: "Automated Report: AgriMacro Daily Premium Report"
-        # The reports are saved in the output directory
-        file_pattern: "output/**/*.md output/**/*.html output/**/*.json"
-        repository: .
-        commit_user_name: AgriMacro Bot
-        commit_user_email: bot@agrimacro.com
-        commit_author: AgriMacro Bot <bot@agrimacro.com>
+    - name: Commit and Push Reports
+      run: |
+        git config user.email "bot@agrimacro.com"
+        git config user.name "AgriMacro Bot"
+        
+        # Check if there are any changes in the output directory
+        if [ -n "$(git status --porcelain output/)" ]; then
+          git add output/
+          git commit -m "Automated Report: AgriMacro Daily Premium Report"
+          git push origin main
+        else
+          echo "No changes in output directory"
+        fi
