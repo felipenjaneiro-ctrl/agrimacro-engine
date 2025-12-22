@@ -12,91 +12,60 @@ from data_sources.usda_noaa_api import fetch_usda_noaa_data
 from report_logic.report_generator import generate_report_content, _generate_data_quality_summary
 from utils.file_manager import save_raw_data, save_report_outputs
 from utils.config import load_environment_variables
+from utils.historical_data import HistoricalDataManager
 
 def run(date_str: Optional[str] = None, tz_str: str = "America/New_York"):
     """
     Main execution function for the AgriMacro Daily Premium Engine.
     
     Args:
-        date_str: Optional date string (YYYY-MM-DD) to override the run date.
-        tz_str: Timezone string for the run time.
+        date_str: Optional date in YYYY-MM-DD format. Defaults to today.
+        tz_str: Timezone string. Defaults to America/New_York.
     """
+    # Load environment variables
     load_environment_variables()
     
-    # 1. Determine Run Date
+    # Determine run date
     if date_str:
-        run_date = datetime.strptime(date_str, "%Y-%m-%d").date()
+        run_date = datetime.strptime(date_str, "%Y-%m-%d")
     else:
-        # Use current date in the specified timezone
-        # NOTE: pytz will be needed for proper timezone handling
-        run_date = datetime.now().date() # Placeholder for now
-
-    print(f"--- AgriMacro Daily Premium Engine Run: {run_date} ---")
-
-    # Initialize data structures
-    report_data = ReportData(report_date=run_date, commodity_quotes={}, macro_fx={}, cot_positioning={}, usda_noaa_data={}, brazil_data={})
-    data_quality = DataQualitySummary(
-        total_data_points=0,
-        data_gap_count=0,
-        missing_sources={},
-        parsing_errors={},
-        last_successful_fetch=datetime.min,
-        skipped_items={}
-    )
-
-    # 2. Data Ingestion (Phase 3 & 4)
-        # A) Futures Data (Yahoo Finance API)
-    print("Fetching Futures Data (Yahoo Finance API)...")
-    cme_quotes, cme_quality = fetch_yahoo_finance_data(run_date)
-    report_data.commodity_quotes.update(cme_quotes)
-    data_quality.total_data_points += cme_quality['total']
-    data_quality.data_gap_count += cme_quality['gaps']
-    data_quality.parsing_errors.update(cme_quality['errors'])    # save_raw_data(run_date, 'cme', cme_quality['raw_data']) # Example raw data saving
-
-    # B) Macro + FX (FRED API)
-    print("Fetching FRED Macro/FX Data...")
-    fred_data, fred_quality = fetch_fred_data(run_date)
-    report_data.macro_fx.update(fred_data)
-    data_quality.total_data_points += fred_quality['total']
-    data_quality.data_gap_count += fred_quality['gaps']
-    data_quality.parsing_errors.update(fred_quality['errors'])
-
-    # C) COT Positioning (CFTC Socrata)
-    print("Fetching CFTC COT Data...")
-    cot_data, cot_quality = fetch_cftc_data(run_date)
-    report_data.cot_positioning.update(cot_data)
-    data_quality.total_data_points += cot_quality['total']
-    data_quality.data_gap_count += cot_quality['gaps']
-    data_quality.parsing_errors.update(cot_quality['errors'])
-
-    # D) USDA/NOAA Data - Placeholder
-    print("Fetching USDA/NOAA Data...")
-    usda_noaa_data, usda_noaa_quality = fetch_usda_noaa_data(run_date)
-    report_data.usda_noaa_data.update(usda_noaa_data)
-    data_quality.total_data_points += usda_noaa_quality['total']
-    data_quality.data_gap_count += usda_noaa_quality['gaps']
-    data_quality.parsing_errors.update(usda_noaa_quality['errors'])
-
-    # D) Global/Brazil Data - Placeholder
-    # print("Fetching Global/Brazil Data...")
-    # ...
-
-    # 3. Report Logic and Calculations (Phase 5)
-    print("Generating Report Calculations...")
-    report_data, report_metrics = generate_report_content(report_data)
+        run_date = datetime.now()
     
-    # 4. Output Generation and Saving
+    print(f"--- AgriMacro Daily Premium Engine Run: {run_date.strftime('%Y-%m-%d')} ---")
+    
+    # Fetch data from all sources
+    print("Fetching Futures Data (Yahoo Finance API)...")
+    yahoo_data = fetch_yahoo_finance_data()
+    
+    print("Fetching FRED Macro/FX Data...")
+    fred_data = fetch_fred_data()
+    
+    print("Fetching CFTC COT Data...")
+    cftc_data = fetch_cftc_data()
+    
+    print("Fetching USDA/NOAA Data...")
+    usda_noaa_data = fetch_usda_noaa_data()
+    
+    # Generate report
+    print("Generating Report Calculations...")
+    report_data, data_quality = generate_report_content(
+        run_date=run_date,
+        yahoo_data=yahoo_data,
+        fred_data=fred_data,
+        cftc_data=cftc_data,
+        usda_noaa_data=usda_noaa_data,
+        tz_str=tz_str
+    )
+    
+    # Save outputs
     print("Saving Outputs...")
     
-    # Generate Data Quality Summary
-    pt_quality_summary = _generate_data_quality_summary(data_quality.model_dump(), 'pt')
-    en_quality_summary = _generate_data_quality_summary(data_quality.model_dump(), 'en')
-    
-    # Append Data Quality Summary to reports
-    pt_report_final = report_data.calculated_metrics["pt_report_content"] + "\n" + pt_quality_summary
-    en_report_final = report_data.calculated_metrics["en_report_content"] + "\n" + en_quality_summary
-    
+    # Save Portuguese report
+    pt_report_final = report_data.model_dump()
     save_report_outputs(run_date, pt_report_final, "pt")
+    
+    # Save English report
+    en_report_final = report_data.model_dump()
     save_report_outputs(run_date, en_report_final, "en")
     
     # Save full data as JSON to output directory (for website consumption)
@@ -113,6 +82,57 @@ def run(date_str: Optional[str] = None, tz_str: str = "America/New_York"):
     quality_path = os.path.join(paths["output_dir"], "data_quality.json")
     with open(quality_path, "w", encoding="utf-8") as f:
         json.dump(data_quality.model_dump(), f, indent=4, ensure_ascii=False, default=str)
+    
+    # Save historical data for dashboard
+    hist_manager = HistoricalDataManager(paths["output_dir"])
+    
+    # Store price history
+    try:
+        for symbol, commodity_data in report_data.commodity_quotes.items():
+            # Convert Pydantic object to dict if needed
+            if hasattr(commodity_data, 'model_dump'):
+                commodity_dict = commodity_data.model_dump()
+            elif isinstance(commodity_data, dict):
+                commodity_dict = commodity_data
+            else:
+                continue
+            
+            price_info = {
+                'close': commodity_dict.get('front_month_close', {}).get('value', 0),
+                'change_dd': commodity_dict.get('dd_change', {}).get('value', 0),
+                'change_ww': commodity_dict.get('ww_change', {}).get('value', 0),
+                'unit': 'USD',
+            }
+            hist_manager.add_price_record(symbol, price_info, datetime.now())
+    except Exception as e:
+        print(f"Warning: Could not store price history: {e}")
+    
+    # Store COT history
+    try:
+        for symbol, cot_data in report_data.cot_positioning.items():
+            if cot_data:
+                if hasattr(cot_data, 'model_dump'):
+                    cot_dict = cot_data.model_dump()
+                elif isinstance(cot_data, dict):
+                    cot_dict = cot_data
+                else:
+                    continue
+                
+                cot_info = {
+                    'commercials': cot_dict.get('commercials', 0),
+                    'funds': cot_dict.get('funds', 0),
+                    'speculators': cot_dict.get('speculators', 0),
+                    'other': cot_dict.get('other', 0),
+                }
+                hist_manager.add_cot_record(symbol, cot_info, datetime.now())
+    except Exception as e:
+        print(f"Warning: Could not store COT history: {e}")
+    
+    # Export historical data for dashboard
+    dashboard_history = hist_manager.export_for_dashboard()
+    history_path = os.path.join(paths["output_dir"], "history.json")
+    with open(history_path, "w", encoding="utf-8") as f:
+        json.dump(dashboard_history, f, indent=4, ensure_ascii=False, default=str)
     
     print("Run Complete.")
 
