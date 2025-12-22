@@ -5,7 +5,8 @@ from typing import Any, Dict
 
 from models.data_models import ReportData, DataQualitySummary
 
-BASE_DIR = os.path.join(os.path.expanduser("~"), "agrimacro_engine")
+# Use current working directory as base (works in GitHub Actions)
+BASE_DIR = os.getcwd()
 OUTPUT_DIR = os.path.join(BASE_DIR, "output")
 RAW_DATA_DIR = os.path.join(BASE_DIR, "data", "raw")
 LOGS_DIR = os.path.join(BASE_DIR, "logs")
