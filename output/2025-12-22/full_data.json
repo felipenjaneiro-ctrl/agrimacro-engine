@@ -1,0 +1,1208 @@
+{
+    "report_date": "2025-12-22 00:00:00",
+    "commodity_quotes": {
+        "ZC": {
+            "symbol": "ZC",
+            "front_month_close": {
+                "value": 4.25,
+                "metadata": {
+                    "source": "Yahoo Finance (ZC=F)",
+                    "timestamp": "2025-12-22 01:49:24.363751",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.0425,
+                "metadata": {
+                    "source": "Yahoo Finance (ZC=F)",
+                    "timestamp": "2025-12-22 01:49:24.363751",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 0.085,
+                "metadata": {
+                    "source": "Yahoo Finance (ZC=F)",
+                    "timestamp": "2025-12-22 01:49:24.363751",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 4.25,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZC=F)",
+                        "timestamp": "2025-12-22 01:49:24.363751",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 4.25,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZC=F)",
+                        "timestamp": "2025-12-22 01:49:24.363751",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 4.25,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZC=F)",
+                        "timestamp": "2025-12-22 01:49:24.363751",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 4.25,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZC=F)",
+                        "timestamp": "2025-12-22 01:49:24.363751",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 4.25,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZC=F)",
+                        "timestamp": "2025-12-22 01:49:24.363751",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "ZS": {
+            "symbol": "ZS",
+            "front_month_close": {
+                "value": 10.15,
+                "metadata": {
+                    "source": "Yahoo Finance (ZS=F)",
+                    "timestamp": "2025-12-22 01:49:24.610088",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.1015,
+                "metadata": {
+                    "source": "Yahoo Finance (ZS=F)",
+                    "timestamp": "2025-12-22 01:49:24.610088",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 0.203,
+                "metadata": {
+                    "source": "Yahoo Finance (ZS=F)",
+                    "timestamp": "2025-12-22 01:49:24.610088",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 10.15,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZS=F)",
+                        "timestamp": "2025-12-22 01:49:24.610088",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 10.15,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZS=F)",
+                        "timestamp": "2025-12-22 01:49:24.610088",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 10.15,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZS=F)",
+                        "timestamp": "2025-12-22 01:49:24.610088",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 10.15,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZS=F)",
+                        "timestamp": "2025-12-22 01:49:24.610088",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 10.15,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZS=F)",
+                        "timestamp": "2025-12-22 01:49:24.610088",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "ZW": {
+            "symbol": "ZW",
+            "front_month_close": {
+                "value": 5.85,
+                "metadata": {
+                    "source": "Yahoo Finance (ZW=F)",
+                    "timestamp": "2025-12-22 01:49:24.788543",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.058499999999999996,
+                "metadata": {
+                    "source": "Yahoo Finance (ZW=F)",
+                    "timestamp": "2025-12-22 01:49:24.788543",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 0.11699999999999999,
+                "metadata": {
+                    "source": "Yahoo Finance (ZW=F)",
+                    "timestamp": "2025-12-22 01:49:24.788543",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 5.85,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZW=F)",
+                        "timestamp": "2025-12-22 01:49:24.788543",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 5.85,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZW=F)",
+                        "timestamp": "2025-12-22 01:49:24.788543",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 5.85,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZW=F)",
+                        "timestamp": "2025-12-22 01:49:24.788543",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 5.85,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZW=F)",
+                        "timestamp": "2025-12-22 01:49:24.788543",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 5.85,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZW=F)",
+                        "timestamp": "2025-12-22 01:49:24.788543",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "KE": {
+            "symbol": "KE",
+            "front_month_close": {
+                "value": 3.95,
+                "metadata": {
+                    "source": "Yahoo Finance (KE=F)",
+                    "timestamp": "2025-12-22 01:49:24.973923",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.0395,
+                "metadata": {
+                    "source": "Yahoo Finance (KE=F)",
+                    "timestamp": "2025-12-22 01:49:24.973923",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 0.079,
+                "metadata": {
+                    "source": "Yahoo Finance (KE=F)",
+                    "timestamp": "2025-12-22 01:49:24.973923",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 3.95,
+                    "metadata": {
+                        "source": "Yahoo Finance (KE=F)",
+                        "timestamp": "2025-12-22 01:49:24.973923",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 3.95,
+                    "metadata": {
+                        "source": "Yahoo Finance (KE=F)",
+                        "timestamp": "2025-12-22 01:49:24.973923",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 3.95,
+                    "metadata": {
+                        "source": "Yahoo Finance (KE=F)",
+                        "timestamp": "2025-12-22 01:49:24.973923",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 3.95,
+                    "metadata": {
+                        "source": "Yahoo Finance (KE=F)",
+                        "timestamp": "2025-12-22 01:49:24.973923",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 3.95,
+                    "metadata": {
+                        "source": "Yahoo Finance (KE=F)",
+                        "timestamp": "2025-12-22 01:49:24.973923",
+                        "unit": "USD/bu",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "ZM": {
+            "symbol": "ZM",
+            "front_month_close": {
+                "value": 18.5,
+                "metadata": {
+                    "source": "Yahoo Finance (ZM=F)",
+                    "timestamp": "2025-12-22 01:49:25.168174",
+                    "unit": "USD/ton",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.185,
+                "metadata": {
+                    "source": "Yahoo Finance (ZM=F)",
+                    "timestamp": "2025-12-22 01:49:25.168174",
+                    "unit": "USD/ton",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 0.37,
+                "metadata": {
+                    "source": "Yahoo Finance (ZM=F)",
+                    "timestamp": "2025-12-22 01:49:25.168174",
+                    "unit": "USD/ton",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 18.5,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZM=F)",
+                        "timestamp": "2025-12-22 01:49:25.168174",
+                        "unit": "USD/ton",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 18.5,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZM=F)",
+                        "timestamp": "2025-12-22 01:49:25.168174",
+                        "unit": "USD/ton",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 18.5,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZM=F)",
+                        "timestamp": "2025-12-22 01:49:25.168174",
+                        "unit": "USD/ton",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 18.5,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZM=F)",
+                        "timestamp": "2025-12-22 01:49:25.168174",
+                        "unit": "USD/ton",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 18.5,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZM=F)",
+                        "timestamp": "2025-12-22 01:49:25.168174",
+                        "unit": "USD/ton",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "ZL": {
+            "symbol": "ZL",
+            "front_month_close": {
+                "value": 0.38,
+                "metadata": {
+                    "source": "Yahoo Finance (ZL=F)",
+                    "timestamp": "2025-12-22 01:49:25.321849",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.0038,
+                "metadata": {
+                    "source": "Yahoo Finance (ZL=F)",
+                    "timestamp": "2025-12-22 01:49:25.321849",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 0.0076,
+                "metadata": {
+                    "source": "Yahoo Finance (ZL=F)",
+                    "timestamp": "2025-12-22 01:49:25.321849",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 0.38,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZL=F)",
+                        "timestamp": "2025-12-22 01:49:25.321849",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 0.38,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZL=F)",
+                        "timestamp": "2025-12-22 01:49:25.321849",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 0.38,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZL=F)",
+                        "timestamp": "2025-12-22 01:49:25.321849",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 0.38,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZL=F)",
+                        "timestamp": "2025-12-22 01:49:25.321849",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 0.38,
+                    "metadata": {
+                        "source": "Yahoo Finance (ZL=F)",
+                        "timestamp": "2025-12-22 01:49:25.321849",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "SB": {
+            "symbol": "SB",
+            "front_month_close": {
+                "value": 0.22,
+                "metadata": {
+                    "source": "Yahoo Finance (SB=F)",
+                    "timestamp": "2025-12-22 01:49:25.498861",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.0022,
+                "metadata": {
+                    "source": "Yahoo Finance (SB=F)",
+                    "timestamp": "2025-12-22 01:49:25.498861",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 0.0044,
+                "metadata": {
+                    "source": "Yahoo Finance (SB=F)",
+                    "timestamp": "2025-12-22 01:49:25.498861",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 0.22,
+                    "metadata": {
+                        "source": "Yahoo Finance (SB=F)",
+                        "timestamp": "2025-12-22 01:49:25.498861",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 0.22,
+                    "metadata": {
+                        "source": "Yahoo Finance (SB=F)",
+                        "timestamp": "2025-12-22 01:49:25.498861",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 0.22,
+                    "metadata": {
+                        "source": "Yahoo Finance (SB=F)",
+                        "timestamp": "2025-12-22 01:49:25.498861",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 0.22,
+                    "metadata": {
+                        "source": "Yahoo Finance (SB=F)",
+                        "timestamp": "2025-12-22 01:49:25.498861",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 0.22,
+                    "metadata": {
+                        "source": "Yahoo Finance (SB=F)",
+                        "timestamp": "2025-12-22 01:49:25.498861",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "KC": {
+            "symbol": "KC",
+            "front_month_close": {
+                "value": 2.1,
+                "metadata": {
+                    "source": "Yahoo Finance (KC=F)",
+                    "timestamp": "2025-12-22 01:49:25.680169",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.021,
+                "metadata": {
+                    "source": "Yahoo Finance (KC=F)",
+                    "timestamp": "2025-12-22 01:49:25.680169",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 0.042,
+                "metadata": {
+                    "source": "Yahoo Finance (KC=F)",
+                    "timestamp": "2025-12-22 01:49:25.680169",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 2.1,
+                    "metadata": {
+                        "source": "Yahoo Finance (KC=F)",
+                        "timestamp": "2025-12-22 01:49:25.680169",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 2.1,
+                    "metadata": {
+                        "source": "Yahoo Finance (KC=F)",
+                        "timestamp": "2025-12-22 01:49:25.680169",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 2.1,
+                    "metadata": {
+                        "source": "Yahoo Finance (KC=F)",
+                        "timestamp": "2025-12-22 01:49:25.680169",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 2.1,
+                    "metadata": {
+                        "source": "Yahoo Finance (KC=F)",
+                        "timestamp": "2025-12-22 01:49:25.680169",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 2.1,
+                    "metadata": {
+                        "source": "Yahoo Finance (KC=F)",
+                        "timestamp": "2025-12-22 01:49:25.680169",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "CC": {
+            "symbol": "CC",
+            "front_month_close": {
+                "value": 2.45,
+                "metadata": {
+                    "source": "Yahoo Finance (CC=F)",
+                    "timestamp": "2025-12-22 01:49:25.852229",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.0245,
+                "metadata": {
+                    "source": "Yahoo Finance (CC=F)",
+                    "timestamp": "2025-12-22 01:49:25.852229",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 0.049,
+                "metadata": {
+                    "source": "Yahoo Finance (CC=F)",
+                    "timestamp": "2025-12-22 01:49:25.852229",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 2.45,
+                    "metadata": {
+                        "source": "Yahoo Finance (CC=F)",
+                        "timestamp": "2025-12-22 01:49:25.852229",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 2.45,
+                    "metadata": {
+                        "source": "Yahoo Finance (CC=F)",
+                        "timestamp": "2025-12-22 01:49:25.852229",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 2.45,
+                    "metadata": {
+                        "source": "Yahoo Finance (CC=F)",
+                        "timestamp": "2025-12-22 01:49:25.852229",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 2.45,
+                    "metadata": {
+                        "source": "Yahoo Finance (CC=F)",
+                        "timestamp": "2025-12-22 01:49:25.852229",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 2.45,
+                    "metadata": {
+                        "source": "Yahoo Finance (CC=F)",
+                        "timestamp": "2025-12-22 01:49:25.852229",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "CT": {
+            "symbol": "CT",
+            "front_month_close": {
+                "value": 0.85,
+                "metadata": {
+                    "source": "Yahoo Finance (CT=F)",
+                    "timestamp": "2025-12-22 01:49:26.045242",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.0085,
+                "metadata": {
+                    "source": "Yahoo Finance (CT=F)",
+                    "timestamp": "2025-12-22 01:49:26.045242",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 0.017,
+                "metadata": {
+                    "source": "Yahoo Finance (CT=F)",
+                    "timestamp": "2025-12-22 01:49:26.045242",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 0.85,
+                    "metadata": {
+                        "source": "Yahoo Finance (CT=F)",
+                        "timestamp": "2025-12-22 01:49:26.045242",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 0.85,
+                    "metadata": {
+                        "source": "Yahoo Finance (CT=F)",
+                        "timestamp": "2025-12-22 01:49:26.045242",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 0.85,
+                    "metadata": {
+                        "source": "Yahoo Finance (CT=F)",
+                        "timestamp": "2025-12-22 01:49:26.045242",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 0.85,
+                    "metadata": {
+                        "source": "Yahoo Finance (CT=F)",
+                        "timestamp": "2025-12-22 01:49:26.045242",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 0.85,
+                    "metadata": {
+                        "source": "Yahoo Finance (CT=F)",
+                        "timestamp": "2025-12-22 01:49:26.045242",
+                        "unit": "USD/lb",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "LE": {
+            "symbol": "LE",
+            "front_month_close": {
+                "value": 95.5,
+                "metadata": {
+                    "source": "Yahoo Finance (LE=F)",
+                    "timestamp": "2025-12-22 01:49:26.225475",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.9550000000000001,
+                "metadata": {
+                    "source": "Yahoo Finance (LE=F)",
+                    "timestamp": "2025-12-22 01:49:26.225475",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 1.9100000000000001,
+                "metadata": {
+                    "source": "Yahoo Finance (LE=F)",
+                    "timestamp": "2025-12-22 01:49:26.225475",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 95.5,
+                    "metadata": {
+                        "source": "Yahoo Finance (LE=F)",
+                        "timestamp": "2025-12-22 01:49:26.225475",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 95.5,
+                    "metadata": {
+                        "source": "Yahoo Finance (LE=F)",
+                        "timestamp": "2025-12-22 01:49:26.225475",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 95.5,
+                    "metadata": {
+                        "source": "Yahoo Finance (LE=F)",
+                        "timestamp": "2025-12-22 01:49:26.225475",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 95.5,
+                    "metadata": {
+                        "source": "Yahoo Finance (LE=F)",
+                        "timestamp": "2025-12-22 01:49:26.225475",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 95.5,
+                    "metadata": {
+                        "source": "Yahoo Finance (LE=F)",
+                        "timestamp": "2025-12-22 01:49:26.225475",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "GF": {
+            "symbol": "GF",
+            "front_month_close": {
+                "value": 88.25,
+                "metadata": {
+                    "source": "Yahoo Finance (GF=F)",
+                    "timestamp": "2025-12-22 01:49:26.399577",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.8825000000000001,
+                "metadata": {
+                    "source": "Yahoo Finance (GF=F)",
+                    "timestamp": "2025-12-22 01:49:26.399577",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 1.7650000000000001,
+                "metadata": {
+                    "source": "Yahoo Finance (GF=F)",
+                    "timestamp": "2025-12-22 01:49:26.399577",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 88.25,
+                    "metadata": {
+                        "source": "Yahoo Finance (GF=F)",
+                        "timestamp": "2025-12-22 01:49:26.399577",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 88.25,
+                    "metadata": {
+                        "source": "Yahoo Finance (GF=F)",
+                        "timestamp": "2025-12-22 01:49:26.399577",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 88.25,
+                    "metadata": {
+                        "source": "Yahoo Finance (GF=F)",
+                        "timestamp": "2025-12-22 01:49:26.399577",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 88.25,
+                    "metadata": {
+                        "source": "Yahoo Finance (GF=F)",
+                        "timestamp": "2025-12-22 01:49:26.399577",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 88.25,
+                    "metadata": {
+                        "source": "Yahoo Finance (GF=F)",
+                        "timestamp": "2025-12-22 01:49:26.399577",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                }
+            }
+        },
+        "HE": {
+            "symbol": "HE",
+            "front_month_close": {
+                "value": 92.75,
+                "metadata": {
+                    "source": "Yahoo Finance (HE=F)",
+                    "timestamp": "2025-12-22 01:49:26.558084",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            },
+            "dd_change": {
+                "value": 0.9275,
+                "metadata": {
+                    "source": "Yahoo Finance (HE=F)",
+                    "timestamp": "2025-12-22 01:49:26.558084",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            },
+            "ww_change": {
+                "value": 1.855,
+                "metadata": {
+                    "source": "Yahoo Finance (HE=F)",
+                    "timestamp": "2025-12-22 01:49:26.558084",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            },
+            "curve": {
+                "C1": {
+                    "value": 92.75,
+                    "metadata": {
+                        "source": "Yahoo Finance (HE=F)",
+                        "timestamp": "2025-12-22 01:49:26.558084",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C2": {
+                    "value": 92.75,
+                    "metadata": {
+                        "source": "Yahoo Finance (HE=F)",
+                        "timestamp": "2025-12-22 01:49:26.558084",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C3": {
+                    "value": 92.75,
+                    "metadata": {
+                        "source": "Yahoo Finance (HE=F)",
+                        "timestamp": "2025-12-22 01:49:26.558084",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C4": {
+                    "value": 92.75,
+                    "metadata": {
+                        "source": "Yahoo Finance (HE=F)",
+                        "timestamp": "2025-12-22 01:49:26.558084",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                },
+                "C5": {
+                    "value": 92.75,
+                    "metadata": {
+                        "source": "Yahoo Finance (HE=F)",
+                        "timestamp": "2025-12-22 01:49:26.558084",
+                        "unit": "USD/cwt",
+                        "data_gap": false
+                    }
+                }
+            }
+        }
+    },
+    "macro_fx": {
+        "USD_BRL": {
+            "value": null,
+            "metadata": {
+                "source": "FRED (DEXBZUS)",
+                "timestamp": "2025-12-22 01:49:26.872632",
+                "unit": "BRL/USD",
+                "data_gap": true
+            }
+        },
+        "USD_INDEX_TW": {
+            "value": null,
+            "metadata": {
+                "source": "FRED (TWEXB)",
+                "timestamp": "2025-12-22 01:49:27.042118",
+                "unit": "Index",
+                "data_gap": true
+            }
+        }
+    },
+    "cot_positioning": {
+        "Legacy_Net_Spec_Position": {
+            "value": null,
+            "metadata": {
+                "source": "CFTC Socrata",
+                "timestamp": "2025-12-22 01:49:27.042145",
+                "unit": "Contracts",
+                "data_gap": true
+            }
+        },
+        "Disaggregated_Net_Spec_Position": {
+            "value": null,
+            "metadata": {
+                "source": "CFTC Socrata",
+                "timestamp": "2025-12-22 01:49:27.042150",
+                "unit": "Contracts",
+                "data_gap": true
+            }
+        }
+    },
+    "usda_noaa_data": {
+        "USDA_WASS_Acreage": {
+            "value": null,
+            "metadata": {
+                "source": "USDA QuickStats",
+                "timestamp": "2025-12-22 01:49:27.042160",
+                "unit": "Acres",
+                "data_gap": true
+            }
+        },
+        "USDA_WASS_Yield": {
+            "value": null,
+            "metadata": {
+                "source": "USDA QuickStats",
+                "timestamp": "2025-12-22 01:49:27.042164",
+                "unit": "bu/acre",
+                "data_gap": true
+            }
+        },
+        "USDA_MMN_Cash_Price": {
+            "value": null,
+            "metadata": {
+                "source": "USDA MMN",
+                "timestamp": "2025-12-22 01:49:27.042167",
+                "unit": "USD/bu",
+                "data_gap": true
+            }
+        },
+        "NOAA_Precip_Forecast": {
+            "value": null,
+            "metadata": {
+                "source": "NOAA",
+                "timestamp": "2025-12-22 01:49:27.042171",
+                "unit": "mm",
+                "data_gap": true
+            }
+        }
+    },
+    "brazil_data": {},
+    "calculated_metrics": {
+        "spreads": {
+            "ZC_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042184",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "ZS_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042195",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "ZW_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042200",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "KE_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042204",
+                    "unit": "USD/bu",
+                    "data_gap": false
+                }
+            },
+            "ZM_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042208",
+                    "unit": "USD/ton",
+                    "data_gap": false
+                }
+            },
+            "ZL_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042212",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "SB_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042216",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "KC_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042221",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "CC_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042225",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "CT_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042229",
+                    "unit": "USD/lb",
+                    "data_gap": false
+                }
+            },
+            "LE_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042235",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            },
+            "GF_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042239",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            },
+            "HE_C1_C2_SPREAD": {
+                "value": 0.0,
+                "metadata": {
+                    "source": "Calculated (C1-C2 Spread)",
+                    "timestamp": "2025-12-22 01:49:27.042242",
+                    "unit": "USD/cwt",
+                    "data_gap": false
+                }
+            }
+        },
+        "pt_report_content": "# AgriMacro Daily Premium Engine - Relatório Diário\n**Data do Relatório:** 2025-12-22\n## 1) Market Snapshot\n| Commodity | Fechamento | D/D Change | W/W Change | Unidade |\n|---|---|---|---|---|\n| ZC | 4.2500 | 0.0425 | 0.0850 | USD/bu |\n| ZS | 10.1500 | 0.1015 | 0.2030 | USD/bu |\n| ZW | 5.8500 | 0.0585 | 0.1170 | USD/bu |\n| KE | 3.9500 | 0.0395 | 0.0790 | USD/bu |\n| ZM | 18.5000 | 0.1850 | 0.3700 | USD/ton |\n| ZL | 0.3800 | 0.0038 | 0.0076 | USD/lb |\n| SB | 0.2200 | 0.0022 | 0.0044 | USD/lb |\n| KC | 2.1000 | 0.0210 | 0.0420 | USD/lb |\n| CC | 2 | 0 | 0.0490 | USD/lb |\n| CT | 0.8500 | 0.0085 | 0.0170 | USD/lb |\n| LE | 95.5000 | 0.9550 | 1.9100 | USD/cwt |\n| GF | 88.2500 | 0.8825 | 1.7650 | USD/cwt |\n| HE | 92.7500 | 0.9275 | 1.8550 | USD/cwt |\n---\n## 2) Comentário de Mercado\n### A) Macro Regime\nO câmbio USD/BRL não está disponível (DATA GAP). O Índice Dólar não está disponível (DATA GAP).\n\n### B) Posição dos Especuladores (COT)\nDados COT não disponíveis (DATA GAP).\n\n### C) Spreads e Curvas\nCálculo de spreads indisponível (DATA GAP).\n\n### D) AMCI & AG-Risk (Placeholder)\nO **AgriMacro Commodity Index (AMCI)** e o **AG-Risk** são métricas proprietárias que serão calculadas aqui para fornecer uma visão consolidada do risco e do momentum do mercado.\nAtualmente, estes dados estão em desenvolvimento e serão integrados na próxima fase.\n",
+        "en_report_content": "# AgriMacro Daily Premium Engine - Daily Report\n**Report Date:** 2025-12-22\n## 1) Market Snapshot\n| Commodity | Close | D/D Change | W/W Change | Unit |\n|---|---|---|---|---|\n| ZC | 4.2500 | 0.0425 | 0.0850 | USD/bu |\n| ZS | 10.1500 | 0.1015 | 0.2030 | USD/bu |\n| ZW | 5.8500 | 0.0585 | 0.1170 | USD/bu |\n| KE | 3.9500 | 0.0395 | 0.0790 | USD/bu |\n| ZM | 18.5000 | 0.1850 | 0.3700 | USD/ton |\n| ZL | 0.3800 | 0.0038 | 0.0076 | USD/lb |\n| SB | 0.2200 | 0.0022 | 0.0044 | USD/lb |\n| KC | 2.1000 | 0.0210 | 0.0420 | USD/lb |\n| CC | 2 | 0 | 0.0490 | USD/lb |\n| CT | 0.8500 | 0.0085 | 0.0170 | USD/lb |\n| LE | 95.5000 | 0.9550 | 1.9100 | USD/cwt |\n| GF | 88.2500 | 0.8825 | 1.7650 | USD/cwt |\n| HE | 92.7500 | 0.9275 | 1.8550 | USD/cwt |\n---\n## 2) Market Commentary\n### A) Macro Regime\nThe USD/BRL exchange rate is not available (DATA GAP). The Dollar Index is not available (DATA GAP).\n\n### B) Speculator Positioning (COT)\nCOT data not available (DATA GAP).\n\n### C) Spreads and Curves\nSpread calculation unavailable (DATA GAP).\n\n### D) AMCI & AG-Risk (Placeholder)\nThe **AgriMacro Commodity Index (AMCI)** and **AG-Risk** are proprietary metrics that will be calculated here to provide a consolidated view of market risk and momentum.\nCurrently, this data is under development and will be integrated in the next phase.\n"
+    }
+}

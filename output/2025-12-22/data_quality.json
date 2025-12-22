@@ -1,0 +1,17 @@
+{
+    "total_data_points": 21,
+    "data_gap_count": 8,
+    "missing_sources": {},
+    "parsing_errors": {
+        "USD_BRL": "Failed to fetch latest value for DEXBZUS",
+        "USD_INDEX_TW": "Failed to fetch latest value for TWEXB",
+        "Legacy_Net_Spec_Position": "CFTC data fetching not fully implemented/tested",
+        "Disaggregated_Net_Spec_Position": "CFTC data fetching not fully implemented/tested",
+        "USDA_WASS_Acreage": "API key missing or data fetching not implemented/tested.",
+        "USDA_WASS_Yield": "API key missing or data fetching not implemented/tested.",
+        "USDA_MMN_Cash_Price": "API key missing or data fetching not implemented/tested.",
+        "NOAA_Precip_Forecast": "API key missing or data fetching not implemented/tested."
+    },
+    "last_successful_fetch": "0001-01-01 00:00:00",
+    "skipped_items": {}
+}
