@@ -99,8 +99,20 @@ def run(date_str: Optional[str] = None, tz_str: str = "America/New_York"):
     save_report_outputs(run_date, pt_report_final, "pt")
     save_report_outputs(run_date, en_report_final, "en")
     
-    save_raw_data(run_date, 'data_quality', data_quality.model_dump_json(indent=4), filename='summary.json')
-    save_raw_data(run_date, 'report_data', report_data.model_dump_json(indent=4), filename='full_data.json')
+    # Save full data as JSON to output directory (for website consumption)
+    from utils.file_manager import get_run_paths
+    import json
+    paths = get_run_paths(run_date)
+    
+    # Save full_data.json to output directory
+    full_data_path = os.path.join(paths["output_dir"], "full_data.json")
+    with open(full_data_path, "w", encoding="utf-8") as f:
+        json.dump(report_data.model_dump(), f, indent=4, ensure_ascii=False, default=str)
+    
+    # Save data_quality.json to output directory
+    quality_path = os.path.join(paths["output_dir"], "data_quality.json")
+    with open(quality_path, "w", encoding="utf-8") as f:
+        json.dump(data_quality.model_dump(), f, indent=4, ensure_ascii=False, default=str)
     
     print("Run Complete.")
 
