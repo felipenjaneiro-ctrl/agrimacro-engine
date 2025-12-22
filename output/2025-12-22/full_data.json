@@ -7,7 +7,7 @@
                 "value": 4.25,
                 "metadata": {
                     "source": "Yahoo Finance (ZC=F)",
-                    "timestamp": "2025-12-22 01:49:24.363751",
+                    "timestamp": "2025-12-22 02:10:27.788717",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -16,7 +16,7 @@
                 "value": 0.0425,
                 "metadata": {
                     "source": "Yahoo Finance (ZC=F)",
-                    "timestamp": "2025-12-22 01:49:24.363751",
+                    "timestamp": "2025-12-22 02:10:27.788717",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -25,7 +25,7 @@
                 "value": 0.085,
                 "metadata": {
                     "source": "Yahoo Finance (ZC=F)",
-                    "timestamp": "2025-12-22 01:49:24.363751",
+                    "timestamp": "2025-12-22 02:10:27.788717",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -35,7 +35,7 @@
                     "value": 4.25,
                     "metadata": {
                         "source": "Yahoo Finance (ZC=F)",
-                        "timestamp": "2025-12-22 01:49:24.363751",
+                        "timestamp": "2025-12-22 02:10:27.788717",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -44,7 +44,7 @@
                     "value": 4.25,
                     "metadata": {
                         "source": "Yahoo Finance (ZC=F)",
-                        "timestamp": "2025-12-22 01:49:24.363751",
+                        "timestamp": "2025-12-22 02:10:27.788717",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -53,7 +53,7 @@
                     "value": 4.25,
                     "metadata": {
                         "source": "Yahoo Finance (ZC=F)",
-                        "timestamp": "2025-12-22 01:49:24.363751",
+                        "timestamp": "2025-12-22 02:10:27.788717",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -62,7 +62,7 @@
                     "value": 4.25,
                     "metadata": {
                         "source": "Yahoo Finance (ZC=F)",
-                        "timestamp": "2025-12-22 01:49:24.363751",
+                        "timestamp": "2025-12-22 02:10:27.788717",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -71,7 +71,7 @@
                     "value": 4.25,
                     "metadata": {
                         "source": "Yahoo Finance (ZC=F)",
-                        "timestamp": "2025-12-22 01:49:24.363751",
+                        "timestamp": "2025-12-22 02:10:27.788717",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -84,7 +84,7 @@
                 "value": 10.15,
                 "metadata": {
                     "source": "Yahoo Finance (ZS=F)",
-                    "timestamp": "2025-12-22 01:49:24.610088",
+                    "timestamp": "2025-12-22 02:10:27.906181",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -93,7 +93,7 @@
                 "value": 0.1015,
                 "metadata": {
                     "source": "Yahoo Finance (ZS=F)",
-                    "timestamp": "2025-12-22 01:49:24.610088",
+                    "timestamp": "2025-12-22 02:10:27.906181",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -102,7 +102,7 @@
                 "value": 0.203,
                 "metadata": {
                     "source": "Yahoo Finance (ZS=F)",
-                    "timestamp": "2025-12-22 01:49:24.610088",
+                    "timestamp": "2025-12-22 02:10:27.906181",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -112,7 +112,7 @@
                     "value": 10.15,
                     "metadata": {
                         "source": "Yahoo Finance (ZS=F)",
-                        "timestamp": "2025-12-22 01:49:24.610088",
+                        "timestamp": "2025-12-22 02:10:27.906181",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -121,7 +121,7 @@
                     "value": 10.15,
                     "metadata": {
                         "source": "Yahoo Finance (ZS=F)",
-                        "timestamp": "2025-12-22 01:49:24.610088",
+                        "timestamp": "2025-12-22 02:10:27.906181",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -130,7 +130,7 @@
                     "value": 10.15,
                     "metadata": {
                         "source": "Yahoo Finance (ZS=F)",
-                        "timestamp": "2025-12-22 01:49:24.610088",
+                        "timestamp": "2025-12-22 02:10:27.906181",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -139,7 +139,7 @@
                     "value": 10.15,
                     "metadata": {
                         "source": "Yahoo Finance (ZS=F)",
-                        "timestamp": "2025-12-22 01:49:24.610088",
+                        "timestamp": "2025-12-22 02:10:27.906181",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -148,7 +148,7 @@
                     "value": 10.15,
                     "metadata": {
                         "source": "Yahoo Finance (ZS=F)",
-                        "timestamp": "2025-12-22 01:49:24.610088",
+                        "timestamp": "2025-12-22 02:10:27.906181",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -161,7 +161,7 @@
                 "value": 5.85,
                 "metadata": {
                     "source": "Yahoo Finance (ZW=F)",
-                    "timestamp": "2025-12-22 01:49:24.788543",
+                    "timestamp": "2025-12-22 02:10:28.024953",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -170,7 +170,7 @@
                 "value": 0.058499999999999996,
                 "metadata": {
                     "source": "Yahoo Finance (ZW=F)",
-                    "timestamp": "2025-12-22 01:49:24.788543",
+                    "timestamp": "2025-12-22 02:10:28.024953",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -179,7 +179,7 @@
                 "value": 0.11699999999999999,
                 "metadata": {
                     "source": "Yahoo Finance (ZW=F)",
-                    "timestamp": "2025-12-22 01:49:24.788543",
+                    "timestamp": "2025-12-22 02:10:28.024953",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -189,7 +189,7 @@
                     "value": 5.85,
                     "metadata": {
                         "source": "Yahoo Finance (ZW=F)",
-                        "timestamp": "2025-12-22 01:49:24.788543",
+                        "timestamp": "2025-12-22 02:10:28.024953",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -198,7 +198,7 @@
                     "value": 5.85,
                     "metadata": {
                         "source": "Yahoo Finance (ZW=F)",
-                        "timestamp": "2025-12-22 01:49:24.788543",
+                        "timestamp": "2025-12-22 02:10:28.024953",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -207,7 +207,7 @@
                     "value": 5.85,
                     "metadata": {
                         "source": "Yahoo Finance (ZW=F)",
-                        "timestamp": "2025-12-22 01:49:24.788543",
+                        "timestamp": "2025-12-22 02:10:28.024953",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -216,7 +216,7 @@
                     "value": 5.85,
                     "metadata": {
                         "source": "Yahoo Finance (ZW=F)",
-                        "timestamp": "2025-12-22 01:49:24.788543",
+                        "timestamp": "2025-12-22 02:10:28.024953",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -225,7 +225,7 @@
                     "value": 5.85,
                     "metadata": {
                         "source": "Yahoo Finance (ZW=F)",
-                        "timestamp": "2025-12-22 01:49:24.788543",
+                        "timestamp": "2025-12-22 02:10:28.024953",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -238,7 +238,7 @@
                 "value": 3.95,
                 "metadata": {
                     "source": "Yahoo Finance (KE=F)",
-                    "timestamp": "2025-12-22 01:49:24.973923",
+                    "timestamp": "2025-12-22 02:10:28.149835",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -247,7 +247,7 @@
                 "value": 0.0395,
                 "metadata": {
                     "source": "Yahoo Finance (KE=F)",
-                    "timestamp": "2025-12-22 01:49:24.973923",
+                    "timestamp": "2025-12-22 02:10:28.149835",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -256,7 +256,7 @@
                 "value": 0.079,
                 "metadata": {
                     "source": "Yahoo Finance (KE=F)",
-                    "timestamp": "2025-12-22 01:49:24.973923",
+                    "timestamp": "2025-12-22 02:10:28.149835",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -266,7 +266,7 @@
                     "value": 3.95,
                     "metadata": {
                         "source": "Yahoo Finance (KE=F)",
-                        "timestamp": "2025-12-22 01:49:24.973923",
+                        "timestamp": "2025-12-22 02:10:28.149835",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -275,7 +275,7 @@
                     "value": 3.95,
                     "metadata": {
                         "source": "Yahoo Finance (KE=F)",
-                        "timestamp": "2025-12-22 01:49:24.973923",
+                        "timestamp": "2025-12-22 02:10:28.149835",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -284,7 +284,7 @@
                     "value": 3.95,
                     "metadata": {
                         "source": "Yahoo Finance (KE=F)",
-                        "timestamp": "2025-12-22 01:49:24.973923",
+                        "timestamp": "2025-12-22 02:10:28.149835",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -293,7 +293,7 @@
                     "value": 3.95,
                     "metadata": {
                         "source": "Yahoo Finance (KE=F)",
-                        "timestamp": "2025-12-22 01:49:24.973923",
+                        "timestamp": "2025-12-22 02:10:28.149835",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -302,7 +302,7 @@
                     "value": 3.95,
                     "metadata": {
                         "source": "Yahoo Finance (KE=F)",
-                        "timestamp": "2025-12-22 01:49:24.973923",
+                        "timestamp": "2025-12-22 02:10:28.149835",
                         "unit": "USD/bu",
                         "data_gap": false
                     }
@@ -315,7 +315,7 @@
                 "value": 18.5,
                 "metadata": {
                     "source": "Yahoo Finance (ZM=F)",
-                    "timestamp": "2025-12-22 01:49:25.168174",
+                    "timestamp": "2025-12-22 02:10:28.267653",
                     "unit": "USD/ton",
                     "data_gap": false
                 }
@@ -324,7 +324,7 @@
                 "value": 0.185,
                 "metadata": {
                     "source": "Yahoo Finance (ZM=F)",
-                    "timestamp": "2025-12-22 01:49:25.168174",
+                    "timestamp": "2025-12-22 02:10:28.267653",
                     "unit": "USD/ton",
                     "data_gap": false
                 }
@@ -333,7 +333,7 @@
                 "value": 0.37,
                 "metadata": {
                     "source": "Yahoo Finance (ZM=F)",
-                    "timestamp": "2025-12-22 01:49:25.168174",
+                    "timestamp": "2025-12-22 02:10:28.267653",
                     "unit": "USD/ton",
                     "data_gap": false
                 }
@@ -343,7 +343,7 @@
                     "value": 18.5,
                     "metadata": {
                         "source": "Yahoo Finance (ZM=F)",
-                        "timestamp": "2025-12-22 01:49:25.168174",
+                        "timestamp": "2025-12-22 02:10:28.267653",
                         "unit": "USD/ton",
                         "data_gap": false
                     }
@@ -352,7 +352,7 @@
                     "value": 18.5,
                     "metadata": {
                         "source": "Yahoo Finance (ZM=F)",
-                        "timestamp": "2025-12-22 01:49:25.168174",
+                        "timestamp": "2025-12-22 02:10:28.267653",
                         "unit": "USD/ton",
                         "data_gap": false
                     }
@@ -361,7 +361,7 @@
                     "value": 18.5,
                     "metadata": {
                         "source": "Yahoo Finance (ZM=F)",
-                        "timestamp": "2025-12-22 01:49:25.168174",
+                        "timestamp": "2025-12-22 02:10:28.267653",
                         "unit": "USD/ton",
                         "data_gap": false
                     }
@@ -370,7 +370,7 @@
                     "value": 18.5,
                     "metadata": {
                         "source": "Yahoo Finance (ZM=F)",
-                        "timestamp": "2025-12-22 01:49:25.168174",
+                        "timestamp": "2025-12-22 02:10:28.267653",
                         "unit": "USD/ton",
                         "data_gap": false
                     }
@@ -379,7 +379,7 @@
                     "value": 18.5,
                     "metadata": {
                         "source": "Yahoo Finance (ZM=F)",
-                        "timestamp": "2025-12-22 01:49:25.168174",
+                        "timestamp": "2025-12-22 02:10:28.267653",
                         "unit": "USD/ton",
                         "data_gap": false
                     }
@@ -392,7 +392,7 @@
                 "value": 0.38,
                 "metadata": {
                     "source": "Yahoo Finance (ZL=F)",
-                    "timestamp": "2025-12-22 01:49:25.321849",
+                    "timestamp": "2025-12-22 02:10:28.389462",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -401,7 +401,7 @@
                 "value": 0.0038,
                 "metadata": {
                     "source": "Yahoo Finance (ZL=F)",
-                    "timestamp": "2025-12-22 01:49:25.321849",
+                    "timestamp": "2025-12-22 02:10:28.389462",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -410,7 +410,7 @@
                 "value": 0.0076,
                 "metadata": {
                     "source": "Yahoo Finance (ZL=F)",
-                    "timestamp": "2025-12-22 01:49:25.321849",
+                    "timestamp": "2025-12-22 02:10:28.389462",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -420,7 +420,7 @@
                     "value": 0.38,
                     "metadata": {
                         "source": "Yahoo Finance (ZL=F)",
-                        "timestamp": "2025-12-22 01:49:25.321849",
+                        "timestamp": "2025-12-22 02:10:28.389462",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -429,7 +429,7 @@
                     "value": 0.38,
                     "metadata": {
                         "source": "Yahoo Finance (ZL=F)",
-                        "timestamp": "2025-12-22 01:49:25.321849",
+                        "timestamp": "2025-12-22 02:10:28.389462",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -438,7 +438,7 @@
                     "value": 0.38,
                     "metadata": {
                         "source": "Yahoo Finance (ZL=F)",
-                        "timestamp": "2025-12-22 01:49:25.321849",
+                        "timestamp": "2025-12-22 02:10:28.389462",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -447,7 +447,7 @@
                     "value": 0.38,
                     "metadata": {
                         "source": "Yahoo Finance (ZL=F)",
-                        "timestamp": "2025-12-22 01:49:25.321849",
+                        "timestamp": "2025-12-22 02:10:28.389462",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -456,7 +456,7 @@
                     "value": 0.38,
                     "metadata": {
                         "source": "Yahoo Finance (ZL=F)",
-                        "timestamp": "2025-12-22 01:49:25.321849",
+                        "timestamp": "2025-12-22 02:10:28.389462",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -469,7 +469,7 @@
                 "value": 0.22,
                 "metadata": {
                     "source": "Yahoo Finance (SB=F)",
-                    "timestamp": "2025-12-22 01:49:25.498861",
+                    "timestamp": "2025-12-22 02:10:28.516943",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -478,7 +478,7 @@
                 "value": 0.0022,
                 "metadata": {
                     "source": "Yahoo Finance (SB=F)",
-                    "timestamp": "2025-12-22 01:49:25.498861",
+                    "timestamp": "2025-12-22 02:10:28.516943",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -487,7 +487,7 @@
                 "value": 0.0044,
                 "metadata": {
                     "source": "Yahoo Finance (SB=F)",
-                    "timestamp": "2025-12-22 01:49:25.498861",
+                    "timestamp": "2025-12-22 02:10:28.516943",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -497,7 +497,7 @@
                     "value": 0.22,
                     "metadata": {
                         "source": "Yahoo Finance (SB=F)",
-                        "timestamp": "2025-12-22 01:49:25.498861",
+                        "timestamp": "2025-12-22 02:10:28.516943",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -506,7 +506,7 @@
                     "value": 0.22,
                     "metadata": {
                         "source": "Yahoo Finance (SB=F)",
-                        "timestamp": "2025-12-22 01:49:25.498861",
+                        "timestamp": "2025-12-22 02:10:28.516943",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -515,7 +515,7 @@
                     "value": 0.22,
                     "metadata": {
                         "source": "Yahoo Finance (SB=F)",
-                        "timestamp": "2025-12-22 01:49:25.498861",
+                        "timestamp": "2025-12-22 02:10:28.516943",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -524,7 +524,7 @@
                     "value": 0.22,
                     "metadata": {
                         "source": "Yahoo Finance (SB=F)",
-                        "timestamp": "2025-12-22 01:49:25.498861",
+                        "timestamp": "2025-12-22 02:10:28.516943",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -533,7 +533,7 @@
                     "value": 0.22,
                     "metadata": {
                         "source": "Yahoo Finance (SB=F)",
-                        "timestamp": "2025-12-22 01:49:25.498861",
+                        "timestamp": "2025-12-22 02:10:28.516943",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -546,7 +546,7 @@
                 "value": 2.1,
                 "metadata": {
                     "source": "Yahoo Finance (KC=F)",
-                    "timestamp": "2025-12-22 01:49:25.680169",
+                    "timestamp": "2025-12-22 02:10:28.643849",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -555,7 +555,7 @@
                 "value": 0.021,
                 "metadata": {
                     "source": "Yahoo Finance (KC=F)",
-                    "timestamp": "2025-12-22 01:49:25.680169",
+                    "timestamp": "2025-12-22 02:10:28.643849",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -564,7 +564,7 @@
                 "value": 0.042,
                 "metadata": {
                     "source": "Yahoo Finance (KC=F)",
-                    "timestamp": "2025-12-22 01:49:25.680169",
+                    "timestamp": "2025-12-22 02:10:28.643849",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -574,7 +574,7 @@
                     "value": 2.1,
                     "metadata": {
                         "source": "Yahoo Finance (KC=F)",
-                        "timestamp": "2025-12-22 01:49:25.680169",
+                        "timestamp": "2025-12-22 02:10:28.643849",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -583,7 +583,7 @@
                     "value": 2.1,
                     "metadata": {
                         "source": "Yahoo Finance (KC=F)",
-                        "timestamp": "2025-12-22 01:49:25.680169",
+                        "timestamp": "2025-12-22 02:10:28.643849",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -592,7 +592,7 @@
                     "value": 2.1,
                     "metadata": {
                         "source": "Yahoo Finance (KC=F)",
-                        "timestamp": "2025-12-22 01:49:25.680169",
+                        "timestamp": "2025-12-22 02:10:28.643849",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -601,7 +601,7 @@
                     "value": 2.1,
                     "metadata": {
                         "source": "Yahoo Finance (KC=F)",
-                        "timestamp": "2025-12-22 01:49:25.680169",
+                        "timestamp": "2025-12-22 02:10:28.643849",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -610,7 +610,7 @@
                     "value": 2.1,
                     "metadata": {
                         "source": "Yahoo Finance (KC=F)",
-                        "timestamp": "2025-12-22 01:49:25.680169",
+                        "timestamp": "2025-12-22 02:10:28.643849",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -623,7 +623,7 @@
                 "value": 2.45,
                 "metadata": {
                     "source": "Yahoo Finance (CC=F)",
-                    "timestamp": "2025-12-22 01:49:25.852229",
+                    "timestamp": "2025-12-22 02:10:28.761105",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -632,7 +632,7 @@
                 "value": 0.0245,
                 "metadata": {
                     "source": "Yahoo Finance (CC=F)",
-                    "timestamp": "2025-12-22 01:49:25.852229",
+                    "timestamp": "2025-12-22 02:10:28.761105",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -641,7 +641,7 @@
                 "value": 0.049,
                 "metadata": {
                     "source": "Yahoo Finance (CC=F)",
-                    "timestamp": "2025-12-22 01:49:25.852229",
+                    "timestamp": "2025-12-22 02:10:28.761105",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -651,7 +651,7 @@
                     "value": 2.45,
                     "metadata": {
                         "source": "Yahoo Finance (CC=F)",
-                        "timestamp": "2025-12-22 01:49:25.852229",
+                        "timestamp": "2025-12-22 02:10:28.761105",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -660,7 +660,7 @@
                     "value": 2.45,
                     "metadata": {
                         "source": "Yahoo Finance (CC=F)",
-                        "timestamp": "2025-12-22 01:49:25.852229",
+                        "timestamp": "2025-12-22 02:10:28.761105",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -669,7 +669,7 @@
                     "value": 2.45,
                     "metadata": {
                         "source": "Yahoo Finance (CC=F)",
-                        "timestamp": "2025-12-22 01:49:25.852229",
+                        "timestamp": "2025-12-22 02:10:28.761105",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -678,7 +678,7 @@
                     "value": 2.45,
                     "metadata": {
                         "source": "Yahoo Finance (CC=F)",
-                        "timestamp": "2025-12-22 01:49:25.852229",
+                        "timestamp": "2025-12-22 02:10:28.761105",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -687,7 +687,7 @@
                     "value": 2.45,
                     "metadata": {
                         "source": "Yahoo Finance (CC=F)",
-                        "timestamp": "2025-12-22 01:49:25.852229",
+                        "timestamp": "2025-12-22 02:10:28.761105",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -700,7 +700,7 @@
                 "value": 0.85,
                 "metadata": {
                     "source": "Yahoo Finance (CT=F)",
-                    "timestamp": "2025-12-22 01:49:26.045242",
+                    "timestamp": "2025-12-22 02:10:28.884286",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -709,7 +709,7 @@
                 "value": 0.0085,
                 "metadata": {
                     "source": "Yahoo Finance (CT=F)",
-                    "timestamp": "2025-12-22 01:49:26.045242",
+                    "timestamp": "2025-12-22 02:10:28.884286",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -718,7 +718,7 @@
                 "value": 0.017,
                 "metadata": {
                     "source": "Yahoo Finance (CT=F)",
-                    "timestamp": "2025-12-22 01:49:26.045242",
+                    "timestamp": "2025-12-22 02:10:28.884286",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -728,7 +728,7 @@
                     "value": 0.85,
                     "metadata": {
                         "source": "Yahoo Finance (CT=F)",
-                        "timestamp": "2025-12-22 01:49:26.045242",
+                        "timestamp": "2025-12-22 02:10:28.884286",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -737,7 +737,7 @@
                     "value": 0.85,
                     "metadata": {
                         "source": "Yahoo Finance (CT=F)",
-                        "timestamp": "2025-12-22 01:49:26.045242",
+                        "timestamp": "2025-12-22 02:10:28.884286",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -746,7 +746,7 @@
                     "value": 0.85,
                     "metadata": {
                         "source": "Yahoo Finance (CT=F)",
-                        "timestamp": "2025-12-22 01:49:26.045242",
+                        "timestamp": "2025-12-22 02:10:28.884286",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -755,7 +755,7 @@
                     "value": 0.85,
                     "metadata": {
                         "source": "Yahoo Finance (CT=F)",
-                        "timestamp": "2025-12-22 01:49:26.045242",
+                        "timestamp": "2025-12-22 02:10:28.884286",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -764,7 +764,7 @@
                     "value": 0.85,
                     "metadata": {
                         "source": "Yahoo Finance (CT=F)",
-                        "timestamp": "2025-12-22 01:49:26.045242",
+                        "timestamp": "2025-12-22 02:10:28.884286",
                         "unit": "USD/lb",
                         "data_gap": false
                     }
@@ -777,7 +777,7 @@
                 "value": 95.5,
                 "metadata": {
                     "source": "Yahoo Finance (LE=F)",
-                    "timestamp": "2025-12-22 01:49:26.225475",
+                    "timestamp": "2025-12-22 02:10:29.012941",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
@@ -786,7 +786,7 @@
                 "value": 0.9550000000000001,
                 "metadata": {
                     "source": "Yahoo Finance (LE=F)",
-                    "timestamp": "2025-12-22 01:49:26.225475",
+                    "timestamp": "2025-12-22 02:10:29.012941",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
@@ -795,7 +795,7 @@
                 "value": 1.9100000000000001,
                 "metadata": {
                     "source": "Yahoo Finance (LE=F)",
-                    "timestamp": "2025-12-22 01:49:26.225475",
+                    "timestamp": "2025-12-22 02:10:29.012941",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
@@ -805,7 +805,7 @@
                     "value": 95.5,
                     "metadata": {
                         "source": "Yahoo Finance (LE=F)",
-                        "timestamp": "2025-12-22 01:49:26.225475",
+                        "timestamp": "2025-12-22 02:10:29.012941",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -814,7 +814,7 @@
                     "value": 95.5,
                     "metadata": {
                         "source": "Yahoo Finance (LE=F)",
-                        "timestamp": "2025-12-22 01:49:26.225475",
+                        "timestamp": "2025-12-22 02:10:29.012941",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -823,7 +823,7 @@
                     "value": 95.5,
                     "metadata": {
                         "source": "Yahoo Finance (LE=F)",
-                        "timestamp": "2025-12-22 01:49:26.225475",
+                        "timestamp": "2025-12-22 02:10:29.012941",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -832,7 +832,7 @@
                     "value": 95.5,
                     "metadata": {
                         "source": "Yahoo Finance (LE=F)",
-                        "timestamp": "2025-12-22 01:49:26.225475",
+                        "timestamp": "2025-12-22 02:10:29.012941",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -841,7 +841,7 @@
                     "value": 95.5,
                     "metadata": {
                         "source": "Yahoo Finance (LE=F)",
-                        "timestamp": "2025-12-22 01:49:26.225475",
+                        "timestamp": "2025-12-22 02:10:29.012941",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -854,7 +854,7 @@
                 "value": 88.25,
                 "metadata": {
                     "source": "Yahoo Finance (GF=F)",
-                    "timestamp": "2025-12-22 01:49:26.399577",
+                    "timestamp": "2025-12-22 02:10:29.130812",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
@@ -863,7 +863,7 @@
                 "value": 0.8825000000000001,
                 "metadata": {
                     "source": "Yahoo Finance (GF=F)",
-                    "timestamp": "2025-12-22 01:49:26.399577",
+                    "timestamp": "2025-12-22 02:10:29.130812",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
@@ -872,7 +872,7 @@
                 "value": 1.7650000000000001,
                 "metadata": {
                     "source": "Yahoo Finance (GF=F)",
-                    "timestamp": "2025-12-22 01:49:26.399577",
+                    "timestamp": "2025-12-22 02:10:29.130812",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
@@ -882,7 +882,7 @@
                     "value": 88.25,
                     "metadata": {
                         "source": "Yahoo Finance (GF=F)",
-                        "timestamp": "2025-12-22 01:49:26.399577",
+                        "timestamp": "2025-12-22 02:10:29.130812",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -891,7 +891,7 @@
                     "value": 88.25,
                     "metadata": {
                         "source": "Yahoo Finance (GF=F)",
-                        "timestamp": "2025-12-22 01:49:26.399577",
+                        "timestamp": "2025-12-22 02:10:29.130812",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -900,7 +900,7 @@
                     "value": 88.25,
                     "metadata": {
                         "source": "Yahoo Finance (GF=F)",
-                        "timestamp": "2025-12-22 01:49:26.399577",
+                        "timestamp": "2025-12-22 02:10:29.130812",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -909,7 +909,7 @@
                     "value": 88.25,
                     "metadata": {
                         "source": "Yahoo Finance (GF=F)",
-                        "timestamp": "2025-12-22 01:49:26.399577",
+                        "timestamp": "2025-12-22 02:10:29.130812",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -918,7 +918,7 @@
                     "value": 88.25,
                     "metadata": {
                         "source": "Yahoo Finance (GF=F)",
-                        "timestamp": "2025-12-22 01:49:26.399577",
+                        "timestamp": "2025-12-22 02:10:29.130812",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -931,7 +931,7 @@
                 "value": 92.75,
                 "metadata": {
                     "source": "Yahoo Finance (HE=F)",
-                    "timestamp": "2025-12-22 01:49:26.558084",
+                    "timestamp": "2025-12-22 02:10:29.247447",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
@@ -940,7 +940,7 @@
                 "value": 0.9275,
                 "metadata": {
                     "source": "Yahoo Finance (HE=F)",
-                    "timestamp": "2025-12-22 01:49:26.558084",
+                    "timestamp": "2025-12-22 02:10:29.247447",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
@@ -949,7 +949,7 @@
                 "value": 1.855,
                 "metadata": {
                     "source": "Yahoo Finance (HE=F)",
-                    "timestamp": "2025-12-22 01:49:26.558084",
+                    "timestamp": "2025-12-22 02:10:29.247447",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
@@ -959,7 +959,7 @@
                     "value": 92.75,
                     "metadata": {
                         "source": "Yahoo Finance (HE=F)",
-                        "timestamp": "2025-12-22 01:49:26.558084",
+                        "timestamp": "2025-12-22 02:10:29.247447",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -968,7 +968,7 @@
                     "value": 92.75,
                     "metadata": {
                         "source": "Yahoo Finance (HE=F)",
-                        "timestamp": "2025-12-22 01:49:26.558084",
+                        "timestamp": "2025-12-22 02:10:29.247447",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -977,7 +977,7 @@
                     "value": 92.75,
                     "metadata": {
                         "source": "Yahoo Finance (HE=F)",
-                        "timestamp": "2025-12-22 01:49:26.558084",
+                        "timestamp": "2025-12-22 02:10:29.247447",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -986,7 +986,7 @@
                     "value": 92.75,
                     "metadata": {
                         "source": "Yahoo Finance (HE=F)",
-                        "timestamp": "2025-12-22 01:49:26.558084",
+                        "timestamp": "2025-12-22 02:10:29.247447",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -995,7 +995,7 @@
                     "value": 92.75,
                     "metadata": {
                         "source": "Yahoo Finance (HE=F)",
-                        "timestamp": "2025-12-22 01:49:26.558084",
+                        "timestamp": "2025-12-22 02:10:29.247447",
                         "unit": "USD/cwt",
                         "data_gap": false
                     }
@@ -1008,7 +1008,7 @@
             "value": null,
             "metadata": {
                 "source": "FRED (DEXBZUS)",
-                "timestamp": "2025-12-22 01:49:26.872632",
+                "timestamp": "2025-12-22 02:10:29.769005",
                 "unit": "BRL/USD",
                 "data_gap": true
             }
@@ -1017,7 +1017,7 @@
             "value": null,
             "metadata": {
                 "source": "FRED (TWEXB)",
-                "timestamp": "2025-12-22 01:49:27.042118",
+                "timestamp": "2025-12-22 02:10:30.033459",
                 "unit": "Index",
                 "data_gap": true
             }
@@ -1028,7 +1028,7 @@
             "value": null,
             "metadata": {
                 "source": "CFTC Socrata",
-                "timestamp": "2025-12-22 01:49:27.042145",
+                "timestamp": "2025-12-22 02:10:30.033497",
                 "unit": "Contracts",
                 "data_gap": true
             }
@@ -1037,7 +1037,7 @@
             "value": null,
             "metadata": {
                 "source": "CFTC Socrata",
-                "timestamp": "2025-12-22 01:49:27.042150",
+                "timestamp": "2025-12-22 02:10:30.033502",
                 "unit": "Contracts",
                 "data_gap": true
             }
@@ -1048,7 +1048,7 @@
             "value": null,
             "metadata": {
                 "source": "USDA QuickStats",
-                "timestamp": "2025-12-22 01:49:27.042160",
+                "timestamp": "2025-12-22 02:10:30.033513",
                 "unit": "Acres",
                 "data_gap": true
             }
@@ -1057,7 +1057,7 @@
             "value": null,
             "metadata": {
                 "source": "USDA QuickStats",
-                "timestamp": "2025-12-22 01:49:27.042164",
+                "timestamp": "2025-12-22 02:10:30.033517",
                 "unit": "bu/acre",
                 "data_gap": true
             }
@@ -1066,7 +1066,7 @@
             "value": null,
             "metadata": {
                 "source": "USDA MMN",
-                "timestamp": "2025-12-22 01:49:27.042167",
+                "timestamp": "2025-12-22 02:10:30.033521",
                 "unit": "USD/bu",
                 "data_gap": true
             }
@@ -1075,7 +1075,7 @@
             "value": null,
             "metadata": {
                 "source": "NOAA",
-                "timestamp": "2025-12-22 01:49:27.042171",
+                "timestamp": "2025-12-22 02:10:30.033526",
                 "unit": "mm",
                 "data_gap": true
             }
@@ -1088,7 +1088,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042184",
+                    "timestamp": "2025-12-22 02:10:30.033539",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -1097,7 +1097,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042195",
+                    "timestamp": "2025-12-22 02:10:30.033554",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -1106,7 +1106,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042200",
+                    "timestamp": "2025-12-22 02:10:30.033559",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -1115,7 +1115,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042204",
+                    "timestamp": "2025-12-22 02:10:30.033563",
                     "unit": "USD/bu",
                     "data_gap": false
                 }
@@ -1124,7 +1124,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042208",
+                    "timestamp": "2025-12-22 02:10:30.033567",
                     "unit": "USD/ton",
                     "data_gap": false
                 }
@@ -1133,7 +1133,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042212",
+                    "timestamp": "2025-12-22 02:10:30.033571",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -1142,7 +1142,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042216",
+                    "timestamp": "2025-12-22 02:10:30.033576",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -1151,7 +1151,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042221",
+                    "timestamp": "2025-12-22 02:10:30.033581",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -1160,7 +1160,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042225",
+                    "timestamp": "2025-12-22 02:10:30.033586",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -1169,7 +1169,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042229",
+                    "timestamp": "2025-12-22 02:10:30.033590",
                     "unit": "USD/lb",
                     "data_gap": false
                 }
@@ -1178,7 +1178,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042235",
+                    "timestamp": "2025-12-22 02:10:30.033597",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
@@ -1187,7 +1187,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042239",
+                    "timestamp": "2025-12-22 02:10:30.033601",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
@@ -1196,7 +1196,7 @@
                 "value": 0.0,
                 "metadata": {
                     "source": "Calculated (C1-C2 Spread)",
-                    "timestamp": "2025-12-22 01:49:27.042242",
+                    "timestamp": "2025-12-22 02:10:30.033605",
                     "unit": "USD/cwt",
                     "data_gap": false
                 }
